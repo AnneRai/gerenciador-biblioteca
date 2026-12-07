@@ -1,2 +1,2 @@
 # gerenciador-biblioteca
-istema de gerenciamento de biblioteca em Python: cadastro, empréstimo, devolução, consulta e análises, com POO e testes automatizados.
+Sistema de gerenciamento de biblioteca em Python: cadastro, empréstimo, devolução, consulta e análises, com POO e testes automatizados.
