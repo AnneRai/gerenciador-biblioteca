@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.idea/
+.vscode/
+.DS_Store
+# dados gerados pelo programa
+dados_biblioteca.json
